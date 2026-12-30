@@ -1,0 +1,30 @@
+{
+  "name": "Lakshmi Matric Hr. Sec. School \u2014 Mark Register & Marksheet",
+  "short_name": "Mark Register",
+  "description": "Offline-ready Mark Register & Marksheet Software for Class X-A Half Yearly Examination 2026.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1e3a8a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
